@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>作品集 | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 加载动画 -->
+  <div class="loader" id="loader">
+    <div class="loader-text">
+      <span>P</span><span>O</span><span>R</span><span>T</span><span>F</span><span>O</span><span>L</span><span>I</span><span>O</span>
+    </div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- 自定义光标 -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- 导航栏 -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">●</span>
+        <span class="logo-text">PORTFOLIO</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link" data-num="01">首页</a></li>
+        <li><a href="#about" class="nav-link" data-num="02">关于</a></li>
+        <li><a href="#works" class="nav-link" data-num="03">作品</a></li>
+        <li><a href="#contact" class="nav-link" data-num="04">联系</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 首页大图 / Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grain"></div>
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-tag reveal-up">
+          <span class="dot"></span>
+          <span>PORTFOLIO / 2026</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="line"><span class="word reveal-text">创造</span></span>
+          <span class="line"><span class="word reveal-text" data-delay="1">值得被</span></span>
+          <span class="line">
+            <span class="word reveal-text accent" data-delay="2">记住</span>
+            <span class="word reveal-text" data-delay="3">的</span>
+          </span>
+          <span class="line"><span class="word reveal-text" data-delay="4">数字体验</span></span>
+        </h1>
+        <div class="hero-meta">
+          <div class="meta-item reveal-up" data-delay="5">
+            <span class="meta-label">DESIGNER</span>
+            <span class="meta-value">独立设计师 &amp; 前端开发者</span>
+          </div>
+          <div class="meta-item reveal-up" data-delay="6">
+            <span class="meta-label">BASED IN</span>
+            <span class="meta-value">中国 · 上海</span>
+          </div>
+          <div class="meta-item reveal-up" data-delay="7">
+            <span class="meta-label">AVAILABLE</span>
+            <span class="meta-value status">接稿中</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-card reveal-zoom" data-delay="3">
+          <img src="assets/A_vibrant_3D_rendered_illustra_2026-07-14T06-01-10_clean.png" alt="3D 创作配图" class="visual-main" />
+          <div class="visual-glow"></div>
+        </div>
+        <img src="assets/A_3D_rendered_glossy_happy_smi_2026-07-14T06-01-10_alpha.png" alt="" class="visual-smile" />
+        <img src="assets/A_3D_rendered_abstract_sculptu_2026-07-14T06-01-10_alpha.png" alt="" class="visual-shapes" />
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"><span></span></div>
+    </div>
+  </section>
+
+  <!-- 关于 / About -->
+  <section class="about" id="about">
+    <div class="section-label">
+      <span class="num">02</span>
+      <span class="label">ABOUT</span>
+    </div>
+    <div class="about-grid">
+      <!-- 左：可交互 3D 工作证 -->
+      <div class="about-visual">
+        <div class="badge-stage" id="badgeStage">
+          <div class="badge-3d" id="badge3d">
+            <!-- 挂绳 SVG -->
+            <svg class="lanyard" viewBox="0 0 320 520" fill="none" preserveAspectRatio="xMidYMax meet">
+              <defs>
+                <linearGradient id="ribbonGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#7c3aed"/>
+                  <stop offset="50%" stop-color="#6366f1"/>
+                  <stop offset="100%" stop-color="#4f46e5"/>
+                </linearGradient>
+                <linearGradient id="ribbonShade" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="rgba(0,0,0,0.4)"/>
+                  <stop offset="20%" stop-color="rgba(0,0,0,0)"/>
+                  <stop offset="80%" stop-color="rgba(0,0,0,0)"/>
+                  <stop offset="100%" stop-color="rgba(0,0,0,0.4)"/>
+                </linearGradient>
+                <path id="textPath1" d="M 160 40 Q 70 140 70 280 L 70 500" />
+                <path id="textPath2" d="M 160 40 Q 250 140 250 280 L 250 500" />
+              </defs>
+              <path d="M 160 20 Q 60 130 70 290 L 80 510" stroke="url(#ribbonGrad)" stroke-width="22" fill="none" stroke-linecap="round"/>
+              <path d="M 160 20 Q 60 130 70 290 L 80 510" stroke="url(#ribbonShade)" stroke-width="22" fill="none" stroke-linecap="round"/>
+              <path d="M 160 20 Q 260 130 250 290 L 240 510" stroke="url(#ribbonGrad)" stroke-width="22" fill="none" stroke-linecap="round"/>
+              <path d="M 160 20 Q 260 130 250 290 L 240 510" stroke="url(#ribbonShade)" stroke-width="22" fill="none" stroke-linecap="round"/>
+              <text font-size="14" font-weight="800" fill="rgba(255,255,255,0.92)" letter-spacing="6">
+                <textPath href="#textPath1" startOffset="0">PROFILE · PORTFOLIO · PROFILE · PORTFOLIO ·</textPath>
+              </text>
+              <text font-size="14" font-weight="800" fill="rgba(255,255,255,0.92)" letter-spacing="6">
+                <textPath href="#textPath2" startOffset="0">PROFILE · PORTFOLIO · PROFILE · PORTFOLIO ·</textPath>
+              </text>
+            </svg>
+
+            <!-- 金属夹具 -->
+            <div class="id-clip">
+              <div class="clip-punch"></div>
+              <div class="clip-body"></div>
+            </div>
+
+            <!-- 工作证卡片（素材图替代红色背景） -->
+            <div class="id-card">
+              <!-- 素材图背景层 -->
+              <div class="card-photo">
+                <img src="assets/avatar_3d_alpha_card.png" alt="3D 角色" />
+              </div>
+              <!-- 底部暗色渐变（让文字可读） -->
+              <div class="card-overlay"></div>
+              <!-- 光泽扫过 -->
+              <div class="card-shine"></div>
+              <!-- 文字层 -->
+              <div class="id-content">
+                <div class="id-info">
+                  <div class="id-name">PORTFOLIO</div>
+                  <div class="id-role">Designer &amp; Developer</div>
+                  <div class="id-meta">SHANGHAI · 2026</div>
+                </div>
+                <div class="id-qr">
+                  <svg viewBox="0 0 32 32" fill="currentColor">
+                    <rect x="0" y="0" width="8" height="8"/>
+                    <rect x="12" y="0" width="4" height="4"/>
+                    <rect x="20" y="0" width="4" height="4"/>
+                    <rect x="28" y="0" width="4" height="8"/>
+                    <rect x="0" y="12" width="4" height="4"/>
+                    <rect x="8" y="12" width="8" height="4"/>
+                    <rect x="20" y="12" width="4" height="4"/>
+                    <rect x="28" y="12" width="4" height="4"/>
+                    <rect x="0" y="20" width="4" height="4"/>
+                    <rect x="8" y="20" width="4" height="8"/>
+                    <rect x="16" y="20" width="8" height="4"/>
+                    <rect x="28" y="20" width="4" height="8"/>
+                    <rect x="4" y="28" width="4" height="4"/>
+                    <rect x="12" y="28" width="8" height="4"/>
+                    <rect x="24" y="28" width="4" height="4"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="card-stripe"></div>
+            </div>
+
+            <!-- 浮动装饰 -->
+            <div class="float-star star-1">★</div>
+            <div class="float-star star-2">★</div>
+            <div class="float-star star-3">✦</div>
+            <div class="float-dot dot-1"></div>
+            <div class="float-dot dot-2"></div>
+          </div>
+          <div class="drag-hint">
+            <span>↻</span> DRAG TO ROTATE
+          </div>
+        </div>
+      </div>
+
+      <!-- 右：文案 -->
+      <div class="about-content">
+        <h2 class="about-title">
+          <span class="reveal-text">Behind</span>
+          <span class="reveal-text" data-delay="1">the</span>
+          <span class="reveal-text italic" data-delay="2">Visuals.</span>
+        </h2>
+        <div class="about-text">
+          <p class="reveal-up">
+            独立设计师 &amp; 前端开发者，6 年间为 <span class="hl">30+ 品牌</span> 打造从概念到落地的完整数字体验。
+            我相信好的设计应该 <span class="hl">克制、精准</span>，且服务于人。
+          </p>
+          <p class="reveal-up" data-delay="1">
+            擅长将复杂的想法转化为清晰、有情绪的视觉语言。在 <span class="hl">交互设计</span>、<span class="hl">品牌视觉</span> 与 <span class="hl">创意前端</span> 之间自由穿梭。
+          </p>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat reveal-up" data-delay="2">
+            <span class="stat-num" data-count="6">0</span>
+            <span class="stat-label">年经验</span>
+          </div>
+          <div class="stat reveal-up" data-delay="3">
+            <span class="stat-num" data-count="30">0</span><span class="plus">+</span>
+            <span class="stat-label">项目交付</span>
+          </div>
+          <div class="stat reveal-up" data-delay="4">
+            <span class="stat-num" data-count="12">0</span>
+            <span class="stat-label">行业奖项</span>
+          </div>
+        </div>
+
+        <div class="connect">
+          <h3 class="connect-title reveal-up" data-delay="5">Let's Connect</h3>
+          <div class="connect-list">
+            <a href="mailto:hello@portfolio.com" class="connect-item reveal-up" data-delay="6">
+              <span class="connect-icon">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span class="connect-label">EMAIL</span>
+              <span class="connect-value">hello@portfolio.com</span>
+            </a>
+            <a href="#" class="connect-item reveal-up" data-delay="7">
+              <span class="connect-icon">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M12 2C7 2 3 6 3 11c0 7 9 11 9 11s9-4 9-11c0-5-4-9-9-9z" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span class="connect-label">LOCATION</span>
+              <span class="connect-value">上海 · 中国</span>
+            </a>
+            <a href="#" class="connect-item reveal-up" data-delay="8">
+              <span class="connect-icon">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="16" cy="8" r="1.5" fill="currentColor"/><circle cx="8" cy="16" r="1.5" fill="currentColor"/><circle cx="16" cy="16" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+              </span>
+              <span class="connect-label">INSTAGRAM</span>
+              <span class="connect-value">@portfolio</span>
+            </a>
+            <a href="#" class="connect-item reveal-up" data-delay="9">
+              <span class="connect-icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="connect-label">GITHUB</span>
+              <span class="connect-value">@portfolio</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品展示 / Works -->
+  <section class="works" id="works">
+    <div class="works-header">
+      <div class="section-label">
+        <span class="num">03</span>
+        <span class="label">SELECTED WORKS</span>
+      </div>
+      <h2 class="works-title">
+        <span class="reveal-text">精选作品</span>
+      </h2>
+      <p class="works-desc reveal-up">
+        横向浏览 — 每一件作品都是一次与客户的深度协作。
+      </p>
+    </div>
+
+    <div class="works-track" id="worksTrack">
+      <!-- 作品卡片将由 JS 注入 -->
+    </div>
+
+    <div class="works-nav">
+      <button class="works-arrow" id="prevWork" aria-label="上一个">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+      <span class="works-counter"><span id="workCurrent">01</span> <span class="slash">/</span> <span id="workTotal">06</span></span>
+      <button class="works-arrow" id="nextWork" aria-label="下一个">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- 联系 / Contact -->
+  <section class="contact" id="contact">
+    <div class="section-label">
+      <span class="num">04</span>
+      <span class="label">CONTACT</span>
+    </div>
+    <h2 class="contact-title">
+      <span class="reveal-text">让我们</span>
+      <span class="reveal-text" data-delay="1">一起创造</span>
+      <span class="reveal-text" data-delay="2">点什么。</span>
+    </h2>
+    <a href="mailto:hello@portfolio.com" class="contact-email reveal-up">
+      hello@portfolio.com
+      <span class="arrow">↗</span>
+    </a>
+    <div class="contact-socials">
+      <a href="#" class="social reveal-up" data-delay="1">Behance</a>
+      <a href="#" class="social reveal-up" data-delay="2">Dribbble</a>
+      <a href="#" class="social reveal-up" data-delay="3">GitHub</a>
+      <a href="#" class="social reveal-up" data-delay="4">微信</a>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2026 PORTFOLIO. ALL RIGHTS RESERVED.</span>
+      <span class="footer-time" id="footerTime">SHANGHAI / GMT+8</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
